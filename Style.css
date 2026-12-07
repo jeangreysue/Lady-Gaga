@@ -49,5 +49,6 @@ footer {
     transform: rotate(-3deg);
 }
   .link1 {
-    color: purple
+    color: purple;
+      margin-top: 20px;
   }
